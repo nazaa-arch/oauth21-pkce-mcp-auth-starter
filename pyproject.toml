@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oauth21-pkce-mcp-auth-starter"
+version = "0.1.0"
+description = "OAuth 2.1 + PKCE authorization starter template for MCP and A2A servers under Agentic AI Foundation standards."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+mcp-oauth21 = "mcp_oauth21.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_oauth21*"]
