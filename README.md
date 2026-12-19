@@ -1,5 +1,7 @@
 # OAuth 2.1 + PKCE MCP Auth Starter Template
 
+[![CI](https://github.com/nazaa-arch/oauth21-pkce-mcp-auth-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/oauth21-pkce-mcp-auth-starter/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A clean, zero-dependency Python + TypeScript/Next.js starter repository implementing **OAuth 2.1 + mandatory S256 PKCE** for **Model Context Protocol (MCP)** and **Agent-to-Agent (A2A)** servers aligned with the unified authorization standards under the **Agentic AI Foundation**.
 
 ## Purpose
